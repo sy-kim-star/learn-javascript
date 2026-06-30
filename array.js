@@ -26,6 +26,9 @@ const student = {
 console.log("🚀 ~ student:", student);
 
 console.log("student.name", student.name);
-console.log("student.mbti", student.mbti);
+console.log("student.mbti", student["mbti"]); // student.mbti 와 동일
 console.log("student.favoriteColor", student.favoriteColor[2]);
 console.log("favoriteColor size:", student.favoriteColor.length);
+
+// 반복문
+// for문
